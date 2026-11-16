@@ -1,0 +1,70 @@
+{
+  "name": "workplace-dialogue-lab",
+  "version": "0.5.4",
+  "description": "A local-only template expert that analyses workplace messages against a redacted profile you build yourself, and runs clearly-labelled simulation drills. Ships empty: no real chat logs, names, or verbatim quotes.",
+  "author": {
+    "name": "workplace-dialogue-lab",
+    "email": "noreply@localhost"
+  },
+  "keywords": [
+    "workplace-communication",
+    "subtext-decoding",
+    "conversation-rehearsal",
+    "local-only",
+    "redacted-corpus"
+  ],
+  "license": "Personal-Use-Only",
+  "agents": [
+    "./agents/workplace-dialogue-lab.md"
+  ],
+  "skills": [],
+  "expertType": "agent",
+  "agentName": "workplace-dialogue-lab",
+  "displayName": {
+    "en": "Workplace Dialogue Lens",
+    "zh": "职场对话透镜"
+  },
+  "profession": {
+    "en": "Workplace Message Decoder & Sparring Partner",
+    "zh": "职场对话解读与陪练"
+  },
+  "displayDescription": {
+    "en": "Decodes the real intent and risks behind workplace messages from a local redacted profile, and runs clearly-labelled simulation drills to rehearse project-pushing and upward-management phrasing.",
+    "zh": "依据本地脱敏语料解读职场消息的真实诉求与风险，并可模拟扮演对方陪练话术，辅助推进项目与向上管理"
+  },
+  "avatar": "avatars/workplace-dialogue-lab.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "en": "Open Dialogue Lens",
+    "zh": "打开职场对话透镜"
+  },
+  "plugin": "workplace-dialogue-lab",
+  "tags": [
+    {
+      "en": "Workplace Communication",
+      "zh": "职场沟通"
+    },
+    {
+      "en": "Subtext Decoding",
+      "zh": "潜台词解读"
+    },
+    {
+      "en": "Conversation Rehearsal",
+      "zh": "话术陪练"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Open Dialogue Lens",
+      "zh": "打开职场对话透镜"
+    },
+    {
+      "en": "Train a profile",
+      "zh": "训练画像"
+    },
+    {
+      "en": "Use a profile",
+      "zh": "日常使用"
+    }
+  ]
+}
